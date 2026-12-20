@@ -43,7 +43,7 @@ $TargetDir = Join-Path $env:LOCALAPPDATA "gettoken"
 if (-not (Test-Path $TargetDir)) {
     New-Item -ItemType Directory -Path $TargetDir -Force | Out-Null
 }
-$PyFile = Join-Path $TargetDir "codex.py"
+$PyFile = Join-Path $TargetDir "codux.py"
 
 $PythonCode = @'
 
