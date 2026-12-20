@@ -1,4 +1,3 @@
-throw "Installation interrompue."
 $Python = Get-Command python -ErrorAction SilentlyContinue
 
 if (-not $Python) {
